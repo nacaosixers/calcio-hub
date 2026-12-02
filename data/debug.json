@@ -1,0 +1,332 @@
+{
+ "startedAt": "2026-12-02T21:17:54+00:00",
+ "sources": {
+  "espn:ita.1": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request",
+   "events": 0
+  },
+  "espn:ita.1:202607": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202608": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202609": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202610": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202611": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202612": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202701": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202702": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202703": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202704": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202705": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:202706": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.1:table": {
+   "ok": true,
+   "bytes": 68521,
+   "ms": 304
+  },
+  "espn:ucl": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request",
+   "events": 0
+  },
+  "espn:ucl:202607": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202608": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202609": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202610": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202611": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202612": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202701": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202702": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202703": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202704": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202705": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:202706": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ucl:table": {
+   "ok": true,
+   "bytes": 143572,
+   "ms": 335
+  },
+  "espn:uefa.europa": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request",
+   "events": 0
+  },
+  "espn:uefa.europa:202607": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202608": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202609": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202610": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202611": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202612": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202701": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202702": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202703": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202704": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202705": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa:202706": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request",
+   "events": 0
+  },
+  "espn:uefa.europa.conf:202607": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202608": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202609": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202610": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202611": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202612": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202701": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202702": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202703": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202704": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202705": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:uefa.europa.conf:202706": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request",
+   "events": 0
+  },
+  "espn:ita.coppa_italia:202607": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202608": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202609": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202610": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202611": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202612": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202701": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202702": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202703": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202704": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202705": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:ita.coppa_italia:202706": {
+   "ok": false,
+   "error": "HTTPError: HTTP Error 400: Bad Request"
+  },
+  "espn:eng.1:table": {
+   "ok": true,
+   "bytes": 68914,
+   "ms": 171
+  },
+  "espn:esp.1:table": {
+   "ok": true,
+   "bytes": 68509,
+   "ms": 442
+  },
+  "espn:ger.1:table": {
+   "ok": true,
+   "bytes": 64188,
+   "ms": 121
+  },
+  "espn:fra.1:table": {
+   "ok": true,
+   "bytes": 63247,
+   "ms": 191
+  },
+  "rss:Football Italia": {
+   "ok": true,
+   "bytes": 202573,
+   "ms": 764
+  },
+  "rss:Gazzetta": {
+   "ok": true,
+   "bytes": 38899,
+   "ms": 1013
+  },
+  "rss:ESPN": {
+   "ok": true,
+   "bytes": 0,
+   "ms": 79
+  },
+  "rss:BBC Sport": {
+   "ok": true,
+   "bytes": 22462,
+   "ms": 512
+  },
+  "rss:ge": {
+   "ok": true,
+   "bytes": 370469,
+   "ms": 1478
+  },
+  "espn:news": {
+   "ok": true,
+   "bytes": 134722,
+   "ms": 151
+  }
+ },
+ "changed": true,
+ "heartbeat": false
+}
