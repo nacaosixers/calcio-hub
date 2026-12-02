@@ -123,25 +123,64 @@ def parse_event(ev):
         return None
 
 
+MODE = {}
+
+
+def probe_mode(lg):
+    """Descobre qual formato de consulta por data a ESPN aceita hoje (fica registrado no debug)."""
+    if "m" in MODE:
+        return MODE["m"]
+    d0, d1 = NOW - timedelta(days=10), NOW + timedelta(days=10)
+    tries = [("range100", f"?dates={d0:%Y%m%d}-{d1:%Y%m%d}&limit=100"),
+             ("range", f"?dates={d0:%Y%m%d}-{d1:%Y%m%d}"),
+             ("day", f"?dates={NOW:%Y%m%d}")]
+    for name, q in tries:
+        data = get(ESPN.format(lg=lg) + q, f"probe:{name}")
+        if data is not None and "events" in data:
+            MODE["m"] = name
+            LOG["mode"] = name
+            return name
+    MODE["m"] = None
+    LOG["mode"] = None
+    return None
+
+
+def windows(start, end, days):
+    d = start
+    while d < end:
+        e = min(d + timedelta(days=days - 1), end)
+        yield d, e
+        d = e + timedelta(days=1)
+
+
 def season_events(lg, tag):
-    """Todos os jogos da temporada; tenta o intervalo inteiro e cai para janelas mensais."""
-    rng = f"{SEASON_START:%Y%m%d}-{SEASON_END:%Y%m%d}"
-    data = get(ESPN.format(lg=lg) + f"?dates={rng}&limit=1000", tag)
-    evs = (data or {}).get("events") or []
-    if len(evs) < 5:
-        evs, d = [], SEASON_START
-        while d < SEASON_END:
-            e = min(d + timedelta(days=31), SEASON_END)
-            part = get(ESPN.format(lg=lg) + f"?dates={d:%Y%m%d}-{e:%Y%m%d}&limit=400", f"{tag}:{d:%Y%m}")
+    """Jogos da temporada (modo por intervalo) ou de uma janela recente (modo por dia)."""
+    mode = probe_mode("ita.1")
+    evs = []
+    if mode in ("range100", "range"):
+        extra = "&limit=100" if mode == "range100" else ""
+        for a, b in windows(SEASON_START, min(SEASON_END, NOW + timedelta(days=60)), 14):
+            part = get(ESPN.format(lg=lg) + f"?dates={a:%Y%m%d}-{b:%Y%m%d}{extra}", f"{tag}:{a:%m%d}")
             evs += (part or {}).get("events") or []
-            d = e
+    elif mode == "day":
+        back = 45 if lg == "ita.1" else 21
+        d = NOW - timedelta(days=back)
+        while d <= NOW + timedelta(days=21):
+            part = get(ESPN.format(lg=lg) + f"?dates={d:%Y%m%d}", f"{tag}:{d:%m%d}", timeout=15)
+            evs += (part or {}).get("events") or []
+            d += timedelta(days=1)
     out, seen = [], set()
     for ev in evs:
         m = parse_event(ev)
         if m and m["id"] not in seen:
             seen.add(m["id"]); out.append(m)
     out.sort(key=lambda x: x["date"] or "")
-    LOG["sources"].setdefault(tag, {})["events"] = len(out)
+    # resumo no debug, sem uma linha por consulta
+    keys = [k for k in LOG["sources"] if k.startswith(tag + ":")]
+    LOG["sources"][tag] = {"ok": bool(out), "events": len(out), "calls": len(keys),
+                           "failed": sum(1 for k in keys if not LOG["sources"][k].get("ok"))}
+    for k in keys:
+        LOG["sources"].pop(k, None)
     return out
 
 
@@ -303,7 +342,7 @@ def main():
         prev_fm = {r["k"]: r.get("fm") for r in old.get("ita", {}).get("table", [])}
         for r in table:
             seq = fm.get(r["k"], [])
-            r["fm"] = "".join(seq[-5:]) if len(seq) == r["j"] else prev_fm.get(r["k"], "")
+            r["fm"] = "".join(seq[-5:]) if (len(seq) == r["j"] or len(seq) >= 5) else prev_fm.get(r["k"], "")
         new["ita"]["table"] = table
     elif table:
         LOG["warn_table"] = f"tabela da Serie A rejeitada: {len(table)} linhas, sem chave: {[r['n'] for r in table if not r['k']]}"
