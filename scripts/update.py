@@ -184,6 +184,16 @@ def season_events(lg, tag):
     return out
 
 
+def keep_later(new_fx, old_fx):
+    """Mantém jogos futuros já conhecidos que ficaram fora da janela consultada."""
+    if MODE.get("m") != "day":
+        return new_fx
+    edge = (NOW + timedelta(days=21)).isoformat()
+    seen = {(f["h"]["n"], f["a"]["n"]) for f in new_fx}
+    extra = [f for f in (old_fx or []) if (f.get("date") or "") > edge and (f["h"]["n"], f["a"]["n"]) not in seen]
+    return sorted(new_fx + extra, key=lambda f: f.get("date") or "")
+
+
 def split_games(evs, only_ita=False, past=12, ahead=12):
     if only_ita:
         evs = [e for e in evs if e["h"]["k"] or e["a"]["k"]]
@@ -349,7 +359,7 @@ def main():
     if evs:
         res, fx = split_games(evs, past=20, ahead=20)
         if res: new["ita"]["results"] = res
-        if fx: new["ita"]["fixtures"] = fx
+        if fx: new["ita"]["fixtures"] = keep_later(fx, old.get("ita", {}).get("fixtures"))[:20]
         sc, total = scorers(evs)
         gf = sum((r.get("gf") or 0) for r in new["ita"].get("table", []))
         if sc and gf and total >= 0.85 * gf:
@@ -365,7 +375,7 @@ def main():
     if evs:
         res, fx = split_games(evs, only_ita=True, past=10, ahead=8)
         if res: new["ucl"]["results"] = res
-        if fx: new["ucl"]["fixtures"] = fx
+        if fx: new["ucl"]["fixtures"] = keep_later(fx, old.get("ucl", {}).get("fixtures"))
         sc, total = scorers(evs, keyed=False)
         if sc and sc[0]["g"] >= max((s["g"] for s in old.get("ucl", {}).get("scorers", [])), default=0):
             for s in sc:
@@ -378,7 +388,7 @@ def main():
         if evs:
             res, fx = split_games(evs, only_ita=(key != "cop"), past=8, ahead=8)
             if res: new[key]["results"] = res
-            if fx: new[key]["fixtures"] = fx
+            if fx: new[key]["fixtures"] = keep_later(fx, old.get(key, {}).get("fixtures"))
 
     # Outras ligas
     for code, lg, n, size in (("eng", "eng.1", "Premier League", 20), ("esp", "esp.1", "La Liga", 20),
