@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-04T21:25:10+00:00",
+ "startedAt": "2026-12-04T22:27:37+00:00",
  "sources": {
   "probe:range100": {
    "ok": false,
@@ -11,8 +11,8 @@
   },
   "probe:day": {
    "ok": true,
-   "bytes": 17692,
-   "ms": 91
+   "bytes": 13555,
+   "ms": 87
   },
   "espn:ita.1": {
    "ok": true,
@@ -23,7 +23,7 @@
   "espn:ita.1:table": {
    "ok": true,
    "bytes": 68521,
-   "ms": 129
+   "ms": 99
   },
   "espn:ucl": {
    "ok": true,
@@ -34,7 +34,7 @@
   "espn:ucl:table": {
    "ok": true,
    "bytes": 143572,
-   "ms": 134
+   "ms": 281
   },
   "espn:uefa.europa": {
    "ok": true,
@@ -46,7 +46,7 @@
    "ok": true,
    "events": 54,
    "calls": 43,
-   "failed": 1
+   "failed": 0
   },
   "espn:ita.coppa_italia": {
    "ok": true,
@@ -57,56 +57,56 @@
   "espn:eng.1:table": {
    "ok": true,
    "bytes": 68922,
-   "ms": 158
+   "ms": 132
   },
   "espn:esp.1:table": {
    "ok": true,
    "bytes": 68509,
-   "ms": 159
+   "ms": 133
   },
   "espn:ger.1:table": {
    "ok": true,
-   "bytes": 64188,
-   "ms": 220
+   "bytes": 64190,
+   "ms": 148
   },
   "espn:fra.1:table": {
    "ok": true,
-   "bytes": 63247,
-   "ms": 229
+   "bytes": 63250,
+   "ms": 135
   },
   "rss:Football Italia": {
    "ok": true,
-   "bytes": 179870,
-   "ms": 685
+   "bytes": 256069,
+   "ms": 963
   },
   "rss:Gazzetta": {
    "ok": true,
-   "bytes": 41455,
-   "ms": 1149
+   "bytes": 39578,
+   "ms": 1147
   },
   "rss:ESPN": {
    "ok": true,
    "bytes": 0,
-   "ms": 30
+   "ms": 97
   },
   "rss:BBC Sport": {
    "ok": true,
    "bytes": 20909,
-   "ms": 348
+   "ms": 533
   },
   "rss:ge": {
    "ok": true,
-   "bytes": 332922,
-   "ms": 1466
+   "bytes": 333518,
+   "ms": 2006
   },
   "espn:news": {
    "ok": true,
    "bytes": 128399,
-   "ms": 148
+   "ms": 157
   }
  },
  "mode": "day",
- "warn_scorers": "artilharia mantida: 182 gols nos detalhes contra 401 na tabela",
+ "warn_scorers": "artilharia mantida: 182 gols nos detalhes contra 402 na tabela",
  "changed": true,
  "heartbeat": false
 }
