@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-04T08:14:57+00:00",
+ "startedAt": "2026-12-04T09:33:43+00:00",
  "sources": {
   "probe:range100": {
    "ok": false,
@@ -12,7 +12,7 @@
   "probe:day": {
    "ok": true,
    "bytes": 15227,
-   "ms": 108
+   "ms": 59
   },
   "espn:ita.1": {
    "ok": true,
@@ -23,7 +23,7 @@
   "espn:ita.1:table": {
    "ok": true,
    "bytes": 68521,
-   "ms": 77
+   "ms": 640
   },
   "espn:ucl": {
    "ok": true,
@@ -34,7 +34,7 @@
   "espn:ucl:table": {
    "ok": true,
    "bytes": 143572,
-   "ms": 619
+   "ms": 88
   },
   "espn:uefa.europa": {
    "ok": true,
@@ -57,52 +57,52 @@
   "espn:eng.1:table": {
    "ok": true,
    "bytes": 68922,
-   "ms": 54
+   "ms": 79
   },
   "espn:esp.1:table": {
    "ok": true,
    "bytes": 68509,
-   "ms": 215
+   "ms": 137
   },
   "espn:ger.1:table": {
    "ok": true,
    "bytes": 64188,
-   "ms": 72
+   "ms": 792
   },
   "espn:fra.1:table": {
    "ok": true,
    "bytes": 63247,
-   "ms": 53
+   "ms": 295
   },
   "rss:Football Italia": {
    "ok": true,
-   "bytes": 278671,
-   "ms": 1254
+   "bytes": 276326,
+   "ms": 1195
   },
   "rss:Gazzetta": {
    "ok": true,
-   "bytes": 41564,
-   "ms": 836
+   "bytes": 39952,
+   "ms": 301
   },
   "rss:ESPN": {
    "ok": true,
-   "bytes": 0,
-   "ms": 56
+   "bytes": 13455,
+   "ms": 34
   },
   "rss:BBC Sport": {
    "ok": true,
    "bytes": 20914,
-   "ms": 265
+   "ms": 214
   },
   "rss:ge": {
    "ok": true,
-   "bytes": 352717,
-   "ms": 2242
+   "bytes": 349749,
+   "ms": 1948
   },
   "espn:news": {
    "ok": true,
    "bytes": 128321,
-   "ms": 74
+   "ms": 78
   }
  },
  "mode": "day",
