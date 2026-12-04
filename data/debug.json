@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-04T20:24:12+00:00",
+ "startedAt": "2026-12-04T21:25:10+00:00",
  "sources": {
   "probe:range100": {
    "ok": false,
@@ -11,8 +11,8 @@
   },
   "probe:day": {
    "ok": true,
-   "bytes": 14734,
-   "ms": 23
+   "bytes": 17692,
+   "ms": 91
   },
   "espn:ita.1": {
    "ok": true,
@@ -23,7 +23,7 @@
   "espn:ita.1:table": {
    "ok": true,
    "bytes": 68521,
-   "ms": 39
+   "ms": 129
   },
   "espn:ucl": {
    "ok": true,
@@ -34,7 +34,7 @@
   "espn:ucl:table": {
    "ok": true,
    "bytes": 143572,
-   "ms": 72
+   "ms": 134
   },
   "espn:uefa.europa": {
    "ok": true,
@@ -46,7 +46,7 @@
    "ok": true,
    "events": 54,
    "calls": 43,
-   "failed": 0
+   "failed": 1
   },
   "espn:ita.coppa_italia": {
    "ok": true,
@@ -57,56 +57,56 @@
   "espn:eng.1:table": {
    "ok": true,
    "bytes": 68922,
-   "ms": 71
+   "ms": 158
   },
   "espn:esp.1:table": {
    "ok": true,
    "bytes": 68509,
-   "ms": 54
+   "ms": 159
   },
   "espn:ger.1:table": {
    "ok": true,
    "bytes": 64188,
-   "ms": 57
+   "ms": 220
   },
   "espn:fra.1:table": {
    "ok": true,
    "bytes": 63247,
-   "ms": 59
+   "ms": 229
   },
   "rss:Football Italia": {
    "ok": true,
-   "bytes": 179414,
-   "ms": 688
+   "bytes": 179870,
+   "ms": 685
   },
   "rss:Gazzetta": {
    "ok": true,
-   "bytes": 41146,
-   "ms": 1056
+   "bytes": 41455,
+   "ms": 1149
   },
   "rss:ESPN": {
    "ok": true,
    "bytes": 0,
-   "ms": 37
+   "ms": 30
   },
   "rss:BBC Sport": {
    "ok": true,
    "bytes": 20909,
-   "ms": 152
+   "ms": 348
   },
   "rss:ge": {
    "ok": true,
    "bytes": 332922,
-   "ms": 2212
+   "ms": 1466
   },
   "espn:news": {
    "ok": true,
    "bytes": 128399,
-   "ms": 88
+   "ms": 148
   }
  },
  "mode": "day",
- "warn_scorers": "artilharia mantida: 181 gols nos detalhes contra 401 na tabela",
+ "warn_scorers": "artilharia mantida: 182 gols nos detalhes contra 401 na tabela",
  "changed": true,
  "heartbeat": false
 }
