@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-06T20:22:28+00:00",
+ "startedAt": "2026-12-06T21:24:26+00:00",
  "sources": {
   "probe:range100": {
    "ok": false,
@@ -10,103 +10,101 @@
    "error": "HTTPError: HTTP Error 400: Bad Request"
   },
   "probe:day": {
-   "ok": true,
-   "bytes": 48277,
-   "ms": 33
+   "ok": false,
+   "error": "URLError: <urlopen error [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)>"
   },
   "espn:ita.1": {
-   "ok": true,
-   "events": 90,
-   "calls": 67,
+   "ok": false,
+   "events": 0,
+   "calls": 0,
    "failed": 0
   },
   "espn:ita.1:table": {
    "ok": true,
    "bytes": 68521,
-   "ms": 201
+   "ms": 52
   },
   "espn:ucl": {
-   "ok": true,
-   "events": 36,
-   "calls": 43,
+   "ok": false,
+   "events": 0,
+   "calls": 0,
    "failed": 0
   },
   "espn:ucl:table": {
    "ok": true,
    "bytes": 143572,
-   "ms": 55
+   "ms": 275
   },
   "espn:uefa.europa": {
-   "ok": true,
-   "events": 36,
-   "calls": 43,
+   "ok": false,
+   "events": 0,
+   "calls": 0,
    "failed": 0
   },
   "espn:uefa.europa.conf": {
-   "ok": true,
-   "events": 54,
-   "calls": 43,
+   "ok": false,
+   "events": 0,
+   "calls": 0,
    "failed": 0
   },
   "espn:ita.coppa_italia": {
-   "ok": true,
-   "events": 5,
-   "calls": 43,
+   "ok": false,
+   "events": 0,
+   "calls": 0,
    "failed": 0
   },
   "espn:eng.1:table": {
    "ok": true,
    "bytes": 68933,
-   "ms": 242
+   "ms": 566
   },
   "espn:esp.1:table": {
    "ok": true,
    "bytes": 68505,
-   "ms": 166
+   "ms": 57
   },
   "espn:ger.1:table": {
    "ok": true,
    "bytes": 64197,
-   "ms": 70
+   "ms": 259
   },
   "espn:fra.1:table": {
    "ok": true,
    "bytes": 63247,
-   "ms": 123
+   "ms": 69
   },
   "rss:Football Italia": {
    "ok": true,
-   "bytes": 383413,
-   "ms": 641
+   "bytes": 374431,
+   "ms": 2836
   },
   "rss:Gazzetta": {
    "ok": true,
-   "bytes": 39188,
-   "ms": 595
+   "bytes": 37569,
+   "ms": 602
   },
   "rss:ESPN": {
    "ok": true,
-   "bytes": 0,
-   "ms": 17
+   "bytes": 12084,
+   "ms": 9
   },
   "rss:BBC Sport": {
    "ok": true,
    "bytes": 20151,
-   "ms": 512
+   "ms": 169
   },
   "rss:ge": {
    "ok": true,
-   "bytes": 326375,
-   "ms": 1410
+   "bytes": 325874,
+   "ms": 913
   },
   "espn:news": {
    "ok": true,
    "bytes": 129193,
-   "ms": 88
+   "ms": 252
   }
  },
- "mode": "day",
- "warn_scorers": "artilharia mantida: 204 gols nos detalhes contra 425 na tabela",
+ "mode": null,
  "changed": true,
  "heartbeat": false
 }
