@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-13T08:28:37+00:00",
+ "startedAt": "2026-12-14T00:02:56+00:00",
  "sources": {
   "probe:range100": {
    "ok": false,
@@ -11,19 +11,19 @@
   },
   "probe:day": {
    "ok": true,
-   "bytes": 51232,
-   "ms": 145
+   "bytes": 26820,
+   "ms": 46
   },
   "espn:ita.1": {
    "ok": true,
-   "events": 82,
+   "events": 80,
    "calls": 67,
    "failed": 0
   },
   "espn:ita.1:table": {
    "ok": true,
-   "bytes": 68551,
-   "ms": 62
+   "bytes": 68553,
+   "ms": 45
   },
   "espn:ucl": {
    "ok": true,
@@ -34,7 +34,7 @@
   "espn:ucl:table": {
    "ok": true,
    "bytes": 143602,
-   "ms": 205
+   "ms": 47
   },
   "espn:uefa.europa": {
    "ok": true,
@@ -56,57 +56,57 @@
   },
   "espn:eng.1:table": {
    "ok": true,
-   "bytes": 68932,
-   "ms": 142
+   "bytes": 68940,
+   "ms": 34
   },
   "espn:esp.1:table": {
    "ok": true,
-   "bytes": 68512,
-   "ms": 156
+   "bytes": 68514,
+   "ms": 78
   },
   "espn:ger.1:table": {
    "ok": true,
-   "bytes": 64200,
-   "ms": 139
+   "bytes": 64202,
+   "ms": 88
   },
   "espn:fra.1:table": {
    "ok": true,
-   "bytes": 63249,
-   "ms": 164
+   "bytes": 63250,
+   "ms": 153
   },
   "rss:Football Italia": {
    "ok": true,
-   "bytes": 465170,
-   "ms": 891
+   "bytes": 348124,
+   "ms": 797
   },
   "rss:Gazzetta": {
    "ok": true,
-   "bytes": 40087,
-   "ms": 1144
+   "bytes": 37793,
+   "ms": 802
   },
   "rss:ESPN": {
    "ok": true,
    "bytes": 0,
-   "ms": 80
+   "ms": 51
   },
   "rss:BBC Sport": {
    "ok": true,
-   "bytes": 19507,
-   "ms": 285
+   "bytes": 18760,
+   "ms": 303
   },
   "rss:ge": {
    "ok": true,
-   "bytes": 407061,
-   "ms": 2393
+   "bytes": 380772,
+   "ms": 1359
   },
   "espn:news": {
    "ok": true,
-   "bytes": 129380,
-   "ms": 149
+   "bytes": 125934,
+   "ms": 154
   }
  },
  "mode": "day",
- "warn_scorers": "artilharia mantida: 160 gols nos detalhes contra 442 na tabela",
+ "warn_scorers": "artilharia mantida: 162 gols nos detalhes contra 454 na tabela",
  "changed": true,
  "heartbeat": true
 }
