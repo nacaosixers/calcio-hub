@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-24T20:12:11+00:00",
+ "startedAt": "2026-12-25T00:20:00+00:00",
  "sources": {
   "probe:range100": {
    "ok": false,
@@ -12,18 +12,18 @@
   "probe:day": {
    "ok": true,
    "bytes": 2688,
-   "ms": 55
+   "ms": 73
   },
   "espn:ita.1": {
    "ok": true,
-   "events": 80,
+   "events": 82,
    "calls": 67,
    "failed": 0
   },
   "espn:ita.1:table": {
    "ok": true,
    "bytes": 68562,
-   "ms": 34
+   "ms": 101
   },
   "espn:ucl": {
    "ok": true,
@@ -34,7 +34,7 @@
   "espn:ucl:table": {
    "ok": true,
    "bytes": 143602,
-   "ms": 56
+   "ms": 47
   },
   "espn:uefa.europa": {
    "ok": true,
@@ -50,59 +50,59 @@
   },
   "espn:ita.coppa_italia": {
    "ok": true,
-   "events": 5,
+   "events": 4,
    "calls": 43,
    "failed": 0
   },
   "espn:eng.1:table": {
    "ok": true,
    "bytes": 68945,
-   "ms": 30
+   "ms": 55
   },
   "espn:esp.1:table": {
    "ok": true,
    "bytes": 68521,
-   "ms": 48
+   "ms": 38
   },
   "espn:ger.1:table": {
    "ok": true,
    "bytes": 64209,
-   "ms": 36
+   "ms": 68
   },
   "espn:fra.1:table": {
    "ok": true,
    "bytes": 63250,
-   "ms": 32
+   "ms": 75
   },
   "rss:Football Italia": {
    "ok": true,
-   "bytes": 164531,
-   "ms": 570
+   "bytes": 164532,
+   "ms": 584
   },
   "rss:Gazzetta": {
    "ok": true,
    "bytes": 38438,
-   "ms": 350
+   "ms": 735
   },
   "rss:ESPN": {
    "ok": true,
    "bytes": 0,
-   "ms": 18
+   "ms": 83
   },
   "rss:BBC Sport": {
    "ok": true,
-   "bytes": 19734,
-   "ms": 146
+   "bytes": 19743,
+   "ms": 144
   },
   "rss:ge": {
    "ok": true,
    "bytes": 406539,
-   "ms": 2098
+   "ms": 1111
   },
   "espn:news": {
    "ok": true,
    "bytes": 135592,
-   "ms": 133
+   "ms": 106
   }
  },
  "mode": "day",
