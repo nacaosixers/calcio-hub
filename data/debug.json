@@ -1,5 +1,5 @@
 {
- "startedAt": "2026-12-26T16:36:47+00:00",
+ "startedAt": "2026-12-26T20:24:23+00:00",
  "sources": {
   "probe:range100": {
    "ok": false,
@@ -12,7 +12,7 @@
   "probe:day": {
    "ok": true,
    "bytes": 2688,
-   "ms": 57
+   "ms": 33
   },
   "espn:ita.1": {
    "ok": true,
@@ -23,7 +23,7 @@
   "espn:ita.1:table": {
    "ok": true,
    "bytes": 68562,
-   "ms": 98
+   "ms": 53
   },
   "espn:ucl": {
    "ok": true,
@@ -34,7 +34,7 @@
   "espn:ucl:table": {
    "ok": true,
    "bytes": 143602,
-   "ms": 109
+   "ms": 100
   },
   "espn:uefa.europa": {
    "ok": true,
@@ -56,57 +56,57 @@
   },
   "espn:eng.1:table": {
    "ok": true,
-   "bytes": 68943,
-   "ms": 167
+   "bytes": 68950,
+   "ms": 84
   },
   "espn:esp.1:table": {
    "ok": true,
    "bytes": 68521,
-   "ms": 100
+   "ms": 82
   },
   "espn:ger.1:table": {
    "ok": true,
    "bytes": 64209,
-   "ms": 90
+   "ms": 54
   },
   "espn:fra.1:table": {
    "ok": true,
    "bytes": 63250,
-   "ms": 108
+   "ms": 153
   },
   "rss:Football Italia": {
    "ok": true,
-   "bytes": 183743,
-   "ms": 993
+   "bytes": 190588,
+   "ms": 575
   },
   "rss:Gazzetta": {
    "ok": true,
-   "bytes": 44272,
-   "ms": 1518
+   "bytes": 44419,
+   "ms": 863
   },
   "rss:ESPN": {
    "ok": true,
    "bytes": 0,
-   "ms": 14
+   "ms": 37
   },
   "rss:BBC Sport": {
    "ok": true,
    "bytes": 19743,
-   "ms": 351
+   "ms": 301
   },
   "rss:ge": {
    "ok": true,
-   "bytes": 428186,
-   "ms": 2753
+   "bytes": 426828,
+   "ms": 1266
   },
   "espn:news": {
    "ok": true,
    "bytes": 135592,
-   "ms": 133
+   "ms": 123
   }
  },
  "mode": "day",
  "warn_scorers": "artilharia mantida: 152 gols nos detalhes contra 498 na tabela",
  "changed": true,
- "heartbeat": true
+ "heartbeat": false
 }
